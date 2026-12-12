@@ -6,7 +6,6 @@
 
 - Location: Romania · Remote
 - Email: mihai.babet@gmail.com
-- Mobile: +40773385520
 - Web: [https://mihaibabet.ro](https://mihaibabet.ro)
 - GitHub: [https://github.com/babetmihai](https://github.com/babetmihai)
 - LinkedIn: [https://www.linkedin.com/in/mihai-babet/](https://www.linkedin.com/in/mihai-babet/)
