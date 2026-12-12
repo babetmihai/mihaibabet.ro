@@ -13,7 +13,7 @@
 
 ## Summary
 
-Senior full stack developer since 2014. I build web and mobile applications with React, TypeScript, Node.js, Next.js, and React Native, including AI features. 
+Senior full stack developer since 2014. I led a frontend team through the first release of a production product. I build web and mobile applications in React, TypeScript, Node.js, Next.js, and React Native, including AI features on live catalogues. 
 
 ## Skills
 
@@ -27,21 +27,21 @@ Senior full stack developer since 2014. I build web and mobile applications with
 
 **Independent contractor** — Remote — 2025 – Present
 
-**Returo SGR**
+**Autobom**
 
-- Maintained the production web store in Next.js, Zustand, and React Query: bug fixes, features, and performance.
+- Built an iOS, Android, and web product that turns a room photo and a style brief into a furnished image of real catalogue products, in React Native, Expo, TypeScript, and Redux.
+- Built an OpenAI agent in Node.js with the Vercel AI SDK. It reads the room, searches a Shopify catalogue, and selects products that fit.
+- Synchronized retailer catalogues in Firebase and delivered an embeddable widget for store sites.
+- Implemented credit purchases with Stripe and RevenueCat.
+- Built a catalogue and scene tool: product import, image-to-3D models, CLIP matching, and a SketchUp extension. React frontend on Firebase.
 
 **Black Rhino Radio**
 
 - Built an iOS and Android app for live radio, shows, episodes, schedule, background playback, and notifications, in React Native, Expo, TypeScript, and Redux.
 
-**Autobom**
+**Returo SGR**
 
-- Built iOS, Android, and web applications in React Native, Expo, TypeScript, and Redux. A room photo and a style brief produce a furnished image of real catalogue products.
-- Built an OpenAI agent in Node.js with the Vercel AI SDK. It reads the room, searches a Shopify catalogue, and selects products that fit.
-- Synchronized retailer catalogues in Firebase and delivered an embeddable widget for store sites.
-- Implemented credit purchases with Stripe and RevenueCat.
-- Built a catalogue and scene tool: product import, image-to-3D models, CLIP matching, and a SketchUp extension. React frontend on Firebase.
+- Delivered features and performance improvements on the production web store in Next.js, Zustand, and React Query.
 
 ### Technical Lead
 
@@ -51,7 +51,7 @@ Senior full stack developer since 2014. I build web and mobile applications with
 - Rebuilt the frontend in React, TypeScript, and Redux, and defined the architecture and GraphQL API contracts.
 - Integrated the legacy interface into the new application, including communication and authorization between the two.
 - Built visitor check-in with multi-step forms and approval workflows, and workforce scheduling with capacity grids.
-- Transferred the completed codebase to the internal team.
+- Completed the first release and handed the product to the internal team.
 
 ### Senior Frontend Developer
 
@@ -59,8 +59,8 @@ Senior full stack developer since 2014. I build web and mobile applications with
 
 Technical lead for the frontend.
 
-- Defined frontend architecture and development guidelines for React and Redux applications.
-- Built and maintained web applications in React, Redux, JavaScript, Node.js, and Docker.
+- Set the frontend architecture and development guidelines for React and Redux applications.
+- Built and maintained production web applications in React, Redux, JavaScript, Node.js, and Docker.
 
 ### Programming Analyst
 

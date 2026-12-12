@@ -583,119 +583,6 @@
         gap: 1rem;
       }
 
-      /* Experience */
-      .roles {
-        list-style: none;
-        display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-      }
-
-      .role {
-        padding: 1.5rem;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: var(--radius);
-      }
-
-      .role-when {
-        font-size: 0.75rem;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--accent);
-        margin-bottom: 0.5rem;
-      }
-
-      .role h3 {
-        font-family: var(--font-display);
-        font-size: 1.125rem;
-        font-weight: 700;
-        line-height: 1.3;
-      }
-
-      .role-where {
-        font-size: 0.75rem;
-        color: var(--text-muted);
-        margin: 0.375rem 0 0.75rem;
-      }
-
-      .role ul {
-        padding-left: 1.125rem;
-      }
-
-      .role li {
-        font-size: 0.75rem;
-        color: var(--text-body);
-        line-height: 1.75;
-      }
-
-      .role-lead {
-        font-size: 0.75rem;
-        color: var(--text-body);
-        line-height: 1.75;
-        margin-bottom: 0.25rem;
-      }
-
-      .engagement + .engagement {
-        margin-top: 1.25rem;
-        padding-top: 1.25rem;
-        border-top: 1px solid rgba(255, 255, 255, 0.06);
-      }
-
-      .role-where + .engagement,
-      .role-lead + .engagement {
-        margin-top: 0.5rem;
-      }
-
-      .engagement h4 {
-        font-family: var(--font-display);
-        font-size: 0.875rem;
-        font-weight: 700;
-        line-height: 1.35;
-        margin-bottom: 0.25rem;
-      }
-
-      .engagement .role-where {
-        margin-bottom: 0.5rem;
-      }
-
-      .education {
-        margin-top: 2rem;
-      }
-
-      .education h3 {
-        font-family: var(--font-display);
-        font-size: 0.875rem;
-        font-weight: 600;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-        color: var(--accent);
-        margin-bottom: 0.75rem;
-      }
-
-      .education-list {
-        list-style: none;
-        display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-      }
-
-      .education-list li {
-        padding: 1.125rem 1.25rem;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: var(--radius);
-        font-size: 0.75rem;
-        color: var(--text-body);
-        line-height: 1.6;
-      }
-
-      .education-list span {
-        display: block;
-        color: var(--text-muted);
-        margin-top: 0.25rem;
-      }
-
       /* Contact */
       .contact-grid {
         display: grid;
@@ -910,7 +797,6 @@
         <ul class="nav-links" id="site-nav">
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Work</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -926,8 +812,8 @@
           </h1>
           <p class="hero-subtitle fade-in">
             Senior full stack developer since 2014. I build web and mobile
-            applications with React, TypeScript, Node.js, Next.js, and React
-            Native.
+            applications in React, TypeScript, Node.js, Next.js, and React
+            Native, and I have led a frontend team through a first release.
           </p>
           <div class="hero-meta fade-in">
             <span class="meta-chip">
@@ -954,13 +840,14 @@
             <div class="about-text fade-in">
               <p>
                 Senior full stack developer since 2014. I build web and mobile
-                applications with React, TypeScript, Node.js, Next.js, and
-                React Native, including AI features for product catalogues.
+                applications in React, TypeScript, Node.js, Next.js, and React
+                Native, including AI features on live catalogues.
               </p>
               <p>
-                Since 2025 I have worked as an independent contractor. From
-                2021 to 2025 I was technical lead at LUTH &amp; DUMCHEN and led
-                a small frontend team through the first release.
+                From 2021 to 2025 I was technical lead at LUTH &amp; DUMCHEN
+                and led a frontend team through the first release. Since 2025
+                I have worked as an independent contractor on production web
+                and mobile products.
               </p>
             </div>
             <div class="stat-cards fade-in">
@@ -1028,125 +915,13 @@
         </div>
       </section>
 
-      <section id="experience">
-        <div class="container">
-          <p class="section-label fade-in">03 — Experience</p>
-          <h2 class="section-title fade-in">Experience</h2>
-          <ol class="roles">
-            <li class="role fade-in">
-              <div class="role-when">2025 – Present</div>
-              <h3>Senior Full Stack Developer</h3>
-              <p class="role-where">Independent contractor · Remote</p>
-              <div class="engagement">
-                <h4>Returo SGR</h4>
-                <ul>
-                  <li>Maintained the production web store in Next.js, Zustand, and React Query: bug fixes, features, and performance.</li>
-                </ul>
-              </div>
-              <div class="engagement">
-                <h4>Black Rhino Radio</h4>
-                <ul>
-                  <li>Built an iOS and Android app for live radio, shows, episodes, schedule, background playback, and notifications, in React Native, Expo, TypeScript, and Redux.</li>
-                </ul>
-              </div>
-              <div class="engagement">
-                <h4>Autobom</h4>
-                <ul>
-                  <li>Built iOS, Android, and web applications in React Native, Expo, TypeScript, and Redux. A room photo and a style brief produce a furnished image of real catalogue products.</li>
-                  <li>Built an OpenAI agent in Node.js with the Vercel AI SDK. It reads the room, searches a Shopify catalogue, and selects products that fit.</li>
-                  <li>Synchronized retailer catalogues in Firebase and delivered an embeddable widget for store sites.</li>
-                  <li>Implemented credit purchases with Stripe and RevenueCat.</li>
-                  <li>Built a catalogue and scene tool: product import, image-to-3D models, CLIP matching, and a SketchUp extension. React frontend on Firebase.</li>
-                </ul>
-              </div>
-            </li>
-            <li class="role fade-in">
-              <div class="role-when">2021 – 2025</div>
-              <h3>Technical Lead</h3>
-              <p class="role-where">LUTH &amp; DUMCHEN GmbH · Remote</p>
-              <ul>
-                <li>Led three frontend developers and an automation tester to the first release of a visitor management and workforce planning product.</li>
-                <li>Rebuilt the frontend in React, TypeScript, and Redux, and defined the architecture and GraphQL API contracts.</li>
-                <li>Integrated the legacy interface into the new application, including communication and authorization between the two.</li>
-                <li>Built visitor check-in with multi-step forms and approval workflows, and workforce scheduling with capacity grids.</li>
-                <li>Transferred the completed codebase to the internal team.</li>
-              </ul>
-            </li>
-            <li class="role fade-in">
-              <div class="role-when">2018 – 2021</div>
-              <h3>Senior Frontend Developer</h3>
-              <p class="role-where">METRO SYSTEMS Romania · Brașov · Technical lead for the frontend</p>
-              <ul>
-                <li>Defined frontend architecture and development guidelines for React and Redux applications.</li>
-                <li>Built and maintained web applications in React, Redux, JavaScript, Node.js, and Docker.</li>
-              </ul>
-            </li>
-            <li class="role fade-in">
-              <div class="role-when">2014 – 2017</div>
-              <h3>Programming Analyst</h3>
-              <p class="role-where">BIT Software · Brașov</p>
-              <ul>
-                <li>Built progressive web applications in React and JavaScript.</li>
-                <li>Developed ERP features in Java, SQL, and Oracle, including documentation, testing, and support.</li>
-              </ul>
-            </li>
-          </ol>
-          <div class="education">
-            <h3 class="fade-in">Education</h3>
-            <ul class="education-list">
-              <li class="fade-in">
-                Master's degree, Integrated Business Information Systems
-                <span>Universitatea Transilvania din Brasov · 2014 – 2016</span>
-              </li>
-              <li class="fade-in">
-                Bachelor's degree, Business Administration and Management
-                <span>Universitatea Transilvania din Brasov · 2008 – 2011</span>
-              </li>
-              <li class="fade-in">
-                High school, Mathematics and Computer Science
-                <span>Colegiul National Dr. Ioan Mesota, Brasov · 1998 – 2006</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
       <section id="projects">
         <div class="container">
-          <p class="section-label fade-in">04 — Work</p>
+          <p class="section-label fade-in">03 — Work</p>
           <h2 class="section-title fade-in">Selected work</h2>
           <div class="projects-grid">
             <article class="project-card fade-in">
               <div class="project-index">01</div>
-              <h3>Black Rhino Radio</h3>
-              <p>
-                iOS and Android app for live radio, shows, schedule, background
-                playback, and notifications.
-              </p>
-              <div class="project-stack">
-                <span>React Native</span>
-                <span>Expo</span>
-                <span>TypeScript</span>
-                <span>Redux</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://apps.apple.com/app/black-rhino-radio/id1569162668"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-link"
-                >iOS</a>
-                <a
-                  href="https://blackrhinoradio.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-link"
-                >Website</a>
-              </div>
-            </article>
-
-            <article class="project-card fade-in">
-              <div class="project-index">02</div>
               <h3>Autobom</h3>
               <p>
                 Turns a room photo and a style brief into a furnished image of
@@ -1183,11 +958,40 @@
             </article>
 
             <article class="project-card fade-in">
+              <div class="project-index">02</div>
+              <h3>Black Rhino Radio</h3>
+              <p>
+                iOS and Android app for live radio, shows, schedule, background
+                playback, and notifications.
+              </p>
+              <div class="project-stack">
+                <span>React Native</span>
+                <span>Expo</span>
+                <span>TypeScript</span>
+                <span>Redux</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://apps.apple.com/app/black-rhino-radio/id1569162668"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >iOS</a>
+                <a
+                  href="https://blackrhinoradio.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >Website</a>
+              </div>
+            </article>
+
+            <article class="project-card fade-in">
               <div class="project-index">03</div>
               <h3>Returo SGR</h3>
               <p>
-                Production web store in Next.js, Zustand, and React Query.
-                Bug fixes, features, and performance.
+                Features and performance improvements on the production web
+                store in Next.js, Zustand, and React Query.
               </p>
               <div class="project-stack">
                 <span>Next.js</span>
@@ -1201,7 +1005,7 @@
 
       <section id="contact">
         <div class="container">
-          <p class="section-label fade-in">05 — Contact</p>
+          <p class="section-label fade-in">04 — Contact</p>
           <h2 class="section-title fade-in">Contact</h2>
           <div class="contact-grid">
             <div class="contact-links fade-in">
