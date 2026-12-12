@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Mihai Babet, senior software developer in Romania. React, TypeScript, Node.js, GraphQL, REST. Remote contract work."
+      content="Mihai Babet, senior full stack developer in Romania. React, TypeScript, Node.js, Next.js, and React Native. Remote contract work."
     />
     <link rel="canonical" href="https://mihaibabet.ro/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#0a0e14" />
     <meta name="color-scheme" content="dark" />
     <meta property="og:url" content="https://mihaibabet.ro/" />
-    <meta property="og:title" content="Mihai Babet — Software Developer" />
+    <meta property="og:title" content="Mihai Babet — Senior Full Stack Developer" />
     <meta
       property="og:description"
-      content="Senior software developer in Romania. React, TypeScript, Node.js, GraphQL, and REST."
+      content="Senior full stack developer in Romania. React, TypeScript, Node.js, Next.js, and React Native."
     />
     <title>Mihai Babet · mihaibabet.ro</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -583,6 +583,119 @@
         gap: 1rem;
       }
 
+      /* Experience */
+      .roles {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+
+      .role {
+        padding: 1.5rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+      }
+
+      .role-when {
+        font-size: 0.75rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 0.5rem;
+      }
+
+      .role h3 {
+        font-family: var(--font-display);
+        font-size: 1.125rem;
+        font-weight: 700;
+        line-height: 1.3;
+      }
+
+      .role-where {
+        font-size: 0.75rem;
+        color: var(--text-muted);
+        margin: 0.375rem 0 0.75rem;
+      }
+
+      .role ul {
+        padding-left: 1.125rem;
+      }
+
+      .role li {
+        font-size: 0.75rem;
+        color: var(--text-body);
+        line-height: 1.75;
+      }
+
+      .role-lead {
+        font-size: 0.75rem;
+        color: var(--text-body);
+        line-height: 1.75;
+        margin-bottom: 0.25rem;
+      }
+
+      .engagement + .engagement {
+        margin-top: 1.25rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+      }
+
+      .role-where + .engagement,
+      .role-lead + .engagement {
+        margin-top: 0.5rem;
+      }
+
+      .engagement h4 {
+        font-family: var(--font-display);
+        font-size: 0.875rem;
+        font-weight: 700;
+        line-height: 1.35;
+        margin-bottom: 0.25rem;
+      }
+
+      .engagement .role-where {
+        margin-bottom: 0.5rem;
+      }
+
+      .education {
+        margin-top: 2rem;
+      }
+
+      .education h3 {
+        font-family: var(--font-display);
+        font-size: 0.875rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 0.75rem;
+      }
+
+      .education-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+
+      .education-list li {
+        padding: 1.125rem 1.25rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        font-size: 0.75rem;
+        color: var(--text-body);
+        line-height: 1.6;
+      }
+
+      .education-list span {
+        display: block;
+        color: var(--text-muted);
+        margin-top: 0.25rem;
+      }
+
       /* Contact */
       .contact-grid {
         display: grid;
@@ -797,7 +910,8 @@
         <ul class="nav-links" id="site-nav">
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Work</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -806,13 +920,14 @@
     <main>
       <section class="hero">
         <div class="container">
-          <div class="hero-tag fade-in">Senior Software Developer</div>
+          <div class="hero-tag fade-in">Senior Full Stack Developer</div>
           <h1 class="fade-in">
             Mihai <span class="highlight">Babet</span>
           </h1>
           <p class="hero-subtitle fade-in">
-            Software developer based in Romania. I build and maintain web
-            applications with React, TypeScript, Node.js, GraphQL, and REST.
+            Senior full stack developer since 2014. I build web and mobile
+            applications with React, TypeScript, Node.js, Next.js, and React
+            Native.
           </p>
           <div class="hero-meta fade-in">
             <span class="meta-chip">
@@ -838,28 +953,28 @@
           <div class="about-grid">
             <div class="about-text fade-in">
               <p>
-                I am a software developer based in Romania, with over ten years
-                of experience. Most of that time has been spent on React and
-                TypeScript. I also write Node.js services and work with GraphQL
-                and REST APIs.
+                Senior full stack developer since 2014. I build web and mobile
+                applications with React, TypeScript, Node.js, Next.js, and
+                React Native, including AI features for product catalogues.
               </p>
               <p>
-                I work as a contractor. I have led work on new products and
-                existing systems, and taken them to production.
+                Since 2025 I have worked as an independent contractor. From
+                2021 to 2025 I was technical lead at LUTH &amp; DUMCHEN and led
+                a small frontend team through the first release.
               </p>
             </div>
             <div class="stat-cards fade-in">
               <div class="stat-card">
-                <div class="number">10+</div>
-                <div class="label">Years of experience</div>
+                <div class="number">2014</div>
+                <div class="label">Full stack since</div>
               </div>
               <div class="stat-card">
                 <div class="number number--sm">React</div>
-                <div class="label">TypeScript, Node.js</div>
+                <div class="label">TypeScript, Node.js, Next.js</div>
               </div>
               <div class="stat-card">
                 <div class="number number--sm">Remote</div>
-                <div class="label">Contract, based in Romania</div>
+                <div class="label">Contract · Romania</div>
               </div>
             </div>
           </div>
@@ -878,77 +993,141 @@
                 <span class="skill-tag">TypeScript</span>
                 <span class="skill-tag">React</span>
                 <span class="skill-tag">React Native</span>
-                <span class="skill-tag">Expo</span>
                 <span class="skill-tag">Next.js</span>
                 <span class="skill-tag">Redux</span>
-                <span class="skill-tag">Vite</span>
-                <span class="skill-tag">Tailwind</span>
+                <span class="skill-tag">Zustand</span>
+                <span class="skill-tag">React Query</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">Responsive Design</span>
               </div>
             </div>
             <div class="skill-group fade-in">
               <h3>Backend</h3>
               <div class="skill-tags">
                 <span class="skill-tag skill-tag--alt">Node.js</span>
-                <span class="skill-tag skill-tag--alt">Express</span>
-                <span class="skill-tag skill-tag--alt">Firebase</span>
-                <span class="skill-tag skill-tag--alt">Strapi</span>
                 <span class="skill-tag skill-tag--alt">GraphQL</span>
-                <span class="skill-tag skill-tag--alt">REST</span>
-                <span class="skill-tag skill-tag--alt">Docker</span>
-                <span class="skill-tag skill-tag--alt">Google Cloud</span>
+                <span class="skill-tag skill-tag--alt">REST APIs</span>
+                <span class="skill-tag skill-tag--alt">Firebase</span>
               </div>
             </div>
             <div class="skill-group fade-in">
-              <h3>AI</h3>
+              <h3>Other</h3>
               <div class="skill-tags">
-                <span class="skill-tag">LangGraph</span>
-                <span class="skill-tag">OpenAI</span>
-                <span class="skill-tag">Claude</span>
-                <span class="skill-tag">RAG</span>
-              </div>
-            </div>
-            <div class="skill-group fade-in">
-              <h3>Web3</h3>
-              <div class="skill-tags">
-                <span class="skill-tag skill-tag--alt">Solidity</span>
-                <span class="skill-tag skill-tag--alt">Hardhat</span>
-                <span class="skill-tag skill-tag--alt">ethers</span>
-                <span class="skill-tag skill-tag--alt">MetaMask</span>
-              </div>
-            </div>
-            <div class="skill-group fade-in">
-              <h3>Integrations</h3>
-              <div class="skill-tags">
-                <span class="skill-tag">Telegram</span>
+                <span class="skill-tag">PWA</span>
                 <span class="skill-tag">Stripe</span>
-                <span class="skill-tag">Google APIs</span>
-                <span class="skill-tag">YouTube</span>
-                <span class="skill-tag">SketchUp</span>
+                <span class="skill-tag">Shopify</span>
+                <span class="skill-tag">RevenueCat</span>
+                <span class="skill-tag">Frontend Architecture</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">Expo</span>
+                <span class="skill-tag">OpenAI</span>
+                <span class="skill-tag">Vercel AI SDK</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
+      <section id="experience">
+        <div class="container">
+          <p class="section-label fade-in">03 — Experience</p>
+          <h2 class="section-title fade-in">Experience</h2>
+          <ol class="roles">
+            <li class="role fade-in">
+              <div class="role-when">2025 – Present</div>
+              <h3>Senior Full Stack Developer</h3>
+              <p class="role-where">Independent contractor · Remote</p>
+              <div class="engagement">
+                <h4>Returo SGR</h4>
+                <ul>
+                  <li>Maintained the production web store in Next.js, Zustand, and React Query: bug fixes, features, and performance.</li>
+                </ul>
+              </div>
+              <div class="engagement">
+                <h4>Black Rhino Radio</h4>
+                <ul>
+                  <li>Built an iOS and Android app for live radio, shows, episodes, schedule, background playback, and notifications, in React Native, Expo, TypeScript, and Redux.</li>
+                </ul>
+              </div>
+              <div class="engagement">
+                <h4>Autobom</h4>
+                <ul>
+                  <li>Built iOS, Android, and web applications in React Native, Expo, TypeScript, and Redux. A room photo and a style brief produce a furnished image of real catalogue products.</li>
+                  <li>Built an OpenAI agent in Node.js with the Vercel AI SDK. It reads the room, searches a Shopify catalogue, and selects products that fit.</li>
+                  <li>Synchronized retailer catalogues in Firebase and delivered an embeddable widget for store sites.</li>
+                  <li>Implemented credit purchases with Stripe and RevenueCat.</li>
+                  <li>Built a catalogue and scene tool: product import, image-to-3D models, CLIP matching, and a SketchUp extension. React frontend on Firebase.</li>
+                </ul>
+              </div>
+            </li>
+            <li class="role fade-in">
+              <div class="role-when">2021 – 2025</div>
+              <h3>Technical Lead</h3>
+              <p class="role-where">LUTH &amp; DUMCHEN GmbH · Remote</p>
+              <ul>
+                <li>Led three frontend developers and an automation tester to the first release of a visitor management and workforce planning product.</li>
+                <li>Rebuilt the frontend in React, TypeScript, and Redux, and defined the architecture and GraphQL API contracts.</li>
+                <li>Integrated the legacy interface into the new application, including communication and authorization between the two.</li>
+                <li>Built visitor check-in with multi-step forms and approval workflows, and workforce scheduling with capacity grids.</li>
+                <li>Transferred the completed codebase to the internal team.</li>
+              </ul>
+            </li>
+            <li class="role fade-in">
+              <div class="role-when">2018 – 2021</div>
+              <h3>Senior Frontend Developer</h3>
+              <p class="role-where">METRO SYSTEMS Romania · Brașov · Technical lead for the frontend</p>
+              <ul>
+                <li>Defined frontend architecture and development guidelines for React and Redux applications.</li>
+                <li>Built and maintained web applications in React, Redux, JavaScript, Node.js, and Docker.</li>
+              </ul>
+            </li>
+            <li class="role fade-in">
+              <div class="role-when">2014 – 2017</div>
+              <h3>Programming Analyst</h3>
+              <p class="role-where">BIT Software · Brașov</p>
+              <ul>
+                <li>Built progressive web applications in React and JavaScript.</li>
+                <li>Developed ERP features in Java, SQL, and Oracle, including documentation, testing, and support.</li>
+              </ul>
+            </li>
+          </ol>
+          <div class="education">
+            <h3 class="fade-in">Education</h3>
+            <ul class="education-list">
+              <li class="fade-in">
+                Master's degree, Integrated Business Information Systems
+                <span>Universitatea Transilvania din Brasov · 2014 – 2016</span>
+              </li>
+              <li class="fade-in">
+                Bachelor's degree, Business Administration and Management
+                <span>Universitatea Transilvania din Brasov · 2008 – 2011</span>
+              </li>
+              <li class="fade-in">
+                High school, Mathematics and Computer Science
+                <span>Colegiul National Dr. Ioan Mesota, Brasov · 1998 – 2006</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section id="projects">
         <div class="container">
-          <p class="section-label fade-in">03 — Projects</p>
+          <p class="section-label fade-in">04 — Work</p>
           <h2 class="section-title fade-in">Selected work</h2>
           <div class="projects-grid">
             <article class="project-card fade-in">
               <div class="project-index">01</div>
               <h3>Black Rhino Radio</h3>
               <p>
-                iOS and Android app for a radio station — live stream, shows,
-                episodes, schedule, background playback, and notifications for
-                favorite shows.
+                iOS and Android app for live radio, shows, schedule, background
+                playback, and notifications.
               </p>
               <div class="project-stack">
                 <span>React Native</span>
                 <span>Expo</span>
                 <span>TypeScript</span>
                 <span>Redux</span>
-                <span>NativeWind</span>
               </div>
               <div class="project-links">
                 <a
@@ -970,16 +1149,22 @@
               <div class="project-index">02</div>
               <h3>Autobom</h3>
               <p>
-                Furniture catalog pipeline — import product URLs, run AI analysis,
-                generate 3D GLB models, and match scene crops to catalog items
-                for SketchUp import.
+                Turns a room photo and a style brief into a furnished image of
+                real catalogue products. Includes an OpenAI agent, Shopify
+                catalogue search, Firebase sync, Stripe and RevenueCat payments,
+                and a scene tool with 3D models and a SketchUp extension.
               </p>
               <div class="project-stack">
-                <span>React</span>
-                <span>Redux</span>
+                <span>React Native</span>
+                <span>Expo</span>
                 <span>TypeScript</span>
-                <span>Firebase</span>
+                <span>Redux</span>
                 <span>Node.js</span>
+                <span>Firebase</span>
+                <span>Shopify</span>
+                <span>OpenAI</span>
+                <span>Stripe</span>
+                <span>RevenueCat</span>
               </div>
               <div class="project-links">
                 <a
@@ -999,60 +1184,15 @@
 
             <article class="project-card fade-in">
               <div class="project-index">03</div>
-              <h3>Babetbot</h3>
+              <h3>Returo SGR</h3>
               <p>
-                Telegram bot for professional-services intake — LangGraph agent,
-                RAG over firm FAQs, provider relay, and Stripe payments for
-                law firms and psychologists.
+                Production web store in Next.js, Zustand, and React Query.
+                Bug fixes, features, and performance.
               </p>
               <div class="project-stack">
-                <span>TypeScript</span>
-                <span>Node.js</span>
-                <span>LangGraph</span>
-                <span>Firestore</span>
-                <span>Telegram</span>
-                <span>Stripe</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://t.me/babetbot"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-link"
-                >Chat with bot</a>
-                <a
-                  href="https://github.com/babetmihai/babetbot"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-link"
-                >GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card fade-in">
-              <div class="project-index">04</div>
-              <h3>Casino Syndicate</h3>
-              <p>
-                On-chain roulette tables you create and fund from a wallet —
-                Solidity factory and bankroll shares, React UI with a D3 betting
-                table, Hardhat local chain, and MetaMask via ethers.
-              </p>
-              <div class="project-stack">
-                <span>React</span>
-                <span>Redux</span>
-                <span>Mantine</span>
-                <span>Solidity</span>
-                <span>Hardhat</span>
-                <span>ethers</span>
-                <span>D3</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://github.com/babetmihai/casino-syndicate"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-link"
-                >GitHub</a>
+                <span>Next.js</span>
+                <span>Zustand</span>
+                <span>React Query</span>
               </div>
             </article>
           </div>
@@ -1061,10 +1201,17 @@
 
       <section id="contact">
         <div class="container">
-          <p class="section-label fade-in">04 — Contact</p>
+          <p class="section-label fade-in">05 — Contact</p>
           <h2 class="section-title fade-in">Contact</h2>
           <div class="contact-grid">
             <div class="contact-links fade-in">
+              <a href="tel:+40773385520" class="contact-link">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.4 0 .7-.3 1L6.6 10.8z"/></svg>
+                <div>
+                  <span class="label">Mobile</span>
+                  +40 773 385 520
+                </div>
+              </a>
               <a href="mailto:mihai.babet@gmail.com" class="contact-link">
                 <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
                 <div>
@@ -1094,8 +1241,12 @@
                 <span class="lang-level">Contract, remote</span>
               </div>
               <div class="lang-item">
-                <span>Languages</span>
-                <span class="lang-level">English, Romanian</span>
+                <span>English</span>
+                <span class="lang-level">Fluent</span>
+              </div>
+              <div class="lang-item">
+                <span>German</span>
+                <span class="lang-level">Elementary, learning</span>
               </div>
               <div class="lang-item">
                 <span>Timezone</span>
