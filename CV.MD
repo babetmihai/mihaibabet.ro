@@ -6,19 +6,18 @@
 
 - Location: Romania · Remote
 - Email: mihai.babet@gmail.com
-- Web: [https://mihaibabet.ro](https://mihaibabet.ro)
 - GitHub: [https://github.com/babetmihai](https://github.com/babetmihai)
 - LinkedIn: [https://www.linkedin.com/in/mihai-babet/](https://www.linkedin.com/in/mihai-babet/)
 
 ## Summary
 
-Senior full stack developer since 2014. I led a frontend team through the first release of a production product. I build web and mobile applications in React, TypeScript, Node.js, Next.js, and React Native, including AI features on live catalogues. 
+Senior full stack developer since 2014. I led a frontend team through the first release of a production product. I build web and mobile applications in React, TypeScript, Node.js, Next.js, and React Native, including AI features. 
 
 ## Skills
 
 - Frontend: JavaScript, TypeScript, React, React Native, Next.js, Redux, Zustand, React Query, CSS, Responsive Design
-- Backend: Node.js, GraphQL, REST APIs, Firebase
-- Other: Progressive Web Apps (PWA), Stripe, Shopify, RevenueCat, Frontend Architecture, Docker, Expo, OpenAI, Vercel AI SDK
+- Backend: Node.js, GraphQL, REST APIs, Firebase, Supabase, Strapi
+- Other: Progressive Web Apps (PWA), Stripe, Docker, Expo, OpenAI, Vercel AI SDK
 
 ## Experience
 
