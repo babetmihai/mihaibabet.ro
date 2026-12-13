@@ -37,6 +37,10 @@ Senior full stack developer since 2014. I build web and mobile applications in R
 
 - Delivered features and performance improvements on the production web store in Next.js, Zustand, and React Query.
 
+**Intrasonics**
+
+- Built a progressive web app for research-study diaries, with surveys and a barcode scanner, in React, TypeScript, and Redux.
+
 ### Technical Lead
 
 **LUTH & DUMCHEN GmbH** — Remote — 2021 – 2025
