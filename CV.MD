@@ -45,7 +45,6 @@ Senior full stack developer since 2014. I build web and mobile applications in R
 - Rebuilt the frontend in React, TypeScript, and Redux, and defined the architecture and GraphQL API contracts.
 - Integrated the legacy interface into the new application, including communication and authorization between the two.
 - Built visitor check-in with multi-step forms and approval workflows, and workforce scheduling with capacity grids.
-- Completed the first release and handed the product to the internal team.
 
 ### Senior Frontend Developer
 
