@@ -11,13 +11,13 @@
 
 ## Summary
 
-Senior full stack developer since 2014. I led a frontend team through the first release of a production product. I build web and mobile applications in React, TypeScript, Node.js, Next.js, and React Native, including AI features. 
+Senior full stack developer since 2014. I build web and mobile applications in React, TypeScript, Node.js, Next.js, and React Native. 
 
 ## Skills
 
 - Frontend: JavaScript, TypeScript, React, React Native, Next.js, Redux, Zustand, React Query, CSS, Responsive Design
 - Backend: Node.js, Express.js, GraphQL, REST APIs, Firebase, Supabase, Strapi
-- Other: Progressive Web Apps (PWA), Stripe, Docker, Expo, OpenAI, Vercel AI SDK
+- Other: Progressive Web Apps (PWA), Stripe, Docker, Expo, OpenAI
 
 ## Experience
 
@@ -27,11 +27,7 @@ Senior full stack developer since 2014. I led a frontend team through the first 
 
 **Autobom**
 
-- Built an iOS, Android, and web product that turns a room photo and a style brief into a furnished image of real catalogue products, in React Native, Expo, TypeScript, and Redux.
-- Built an OpenAI agent in Node.js with the Vercel AI SDK. It reads the room, searches a Shopify catalogue, and selects products that fit.
-- Synchronized retailer catalogues in Firebase and delivered an embeddable widget for store sites.
-- Implemented credit purchases with Stripe and RevenueCat.
-- Built a catalogue and scene tool: product import, image-to-3D models, CLIP matching, and a SketchUp extension. React frontend on Firebase.
+- Built an MCP with vector search, and an interior design app for iOS, Android, and web that uses real furnishings, in React Native, Expo, TypeScript, and Redux.
 
 **Black Rhino Radio**
 
