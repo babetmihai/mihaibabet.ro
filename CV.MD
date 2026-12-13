@@ -16,7 +16,7 @@ Senior full stack developer since 2014. I led a frontend team through the first 
 ## Skills
 
 - Frontend: JavaScript, TypeScript, React, React Native, Next.js, Redux, Zustand, React Query, CSS, Responsive Design
-- Backend: Node.js, GraphQL, REST APIs, Firebase, Supabase, Strapi
+- Backend: Node.js, Express.js, GraphQL, REST APIs, Firebase, Supabase, Strapi
 - Other: Progressive Web Apps (PWA), Stripe, Docker, Expo, OpenAI, Vercel AI SDK
 
 ## Experience
